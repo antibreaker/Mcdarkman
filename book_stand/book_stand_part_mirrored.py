@@ -20,9 +20,9 @@ DIMPLE_D  = 2.5    # 돔 꼭대기 홈 지름 (0이면 없음)
 DIMPLE_H  = 1.2    # 돔 꼭대기 홈 깊이
 
 CLIP_OD   = 7.0    # C클립 바깥지름
-CLIP_ID   = 3.2    # C클립 안지름 (끼울 핀 지름 + 0.2)
+CLIP_ID   = 3.5    # C클립 안지름 (실측 반지름 1.75mm)
 CLIP_LEN  = 7.5    # C클립 길이 (팔 방향, X)
-CLIP_GAP  = 2.4    # C클립 입구 폭 (핀보다 약간 작아야 '딸깍' 끼워짐)
+CLIP_GAP  = 2.8    # C클립 입구 폭 (핀보다 약간 작아야 '딸깍' 끼워짐)
 
 MIRROR    = True   # True = 사진 부품의 좌우 반전 버전
 EXPORT    = True   # STL 자동 저장 (.blend 파일 옆, 없으면 홈 폴더)
